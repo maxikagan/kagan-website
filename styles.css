@@ -1271,8 +1271,7 @@ body.home-body {
     text-underline-offset: 2px;
 }
 
-.home-section,
-.home-appointments {
+.home-section {
     border-top: 1px solid #d9d6cf;
     padding: 1.25rem 0 0.5rem;
 }
@@ -1330,8 +1329,7 @@ body.home-body {
 }
 
 .home-index .home-section p,
-.home-index .home-section li,
-.home-appointments {
+.home-index .home-section li {
     line-height: 1.55;
 }
 
@@ -1369,52 +1367,8 @@ body.home-body {
     height: auto;
 }
 
-.home-appointments {
-    padding-bottom: 1.25rem;
-}
-
-.home-appointment-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.75rem;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    font-size: 0.95rem;
-}
-
-.home-appointment-list > li {
-    display: flex;
-    min-width: 0;
-    flex-direction: column;
-    padding: 0.9rem 0.85rem;
-    background: #efede8;
-    border-radius: 0.2rem;
-}
-
-.home-appointment-list li > strong {
-    display: block;
-    margin-bottom: 0.25rem;
-    font-weight: 600;
-}
-
-.home-appointment-detail {
-    display: block;
-    font-size: 0.88rem;
-    line-height: 1.5;
-}
-
 .home-appointment-date {
-    display: block;
-    margin-top: auto;
-    padding-top: 0.55rem;
     color: var(--text-secondary);
-    font-size: 0.82rem;
-}
-
-.home-appointment-detail a {
-    text-decoration: underline;
-    text-underline-offset: 2px;
 }
 
 .page-mast {
@@ -1515,10 +1469,6 @@ h2.home-label {
         width: 192px;
         max-width: 100%;
         justify-self: center;
-    }
-
-    .home-appointment-list {
-        grid-template-columns: 1fr;
     }
 
     .mast-name {
