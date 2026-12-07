@@ -1367,9 +1367,6 @@ body.home-body {
     height: auto;
 }
 
-.home-appointment-date {
-    color: var(--text-secondary);
-}
 
 .page-mast {
     margin-bottom: 2.25rem;
