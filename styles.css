@@ -1394,22 +1394,55 @@ body.home-body {
 }
 
 .lang-switch {
-    display: flex;
-    margin-left: 1rem;
-    padding-left: 0.75rem;
-    border-left: 1px solid rgba(255, 255, 255, 0.25);
+    margin-left: 0.75rem;
 }
 
 .lang-switch .nav-link {
-    margin-left: 0;
-    padding: 1rem 0.45rem !important;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.flag {
+    width: 1.35rem;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.lang-switch .dropdown-menu {
+    min-width: 0;
+    padding: 0.3rem 0;
+    border-radius: 0.25rem;
+    font-size: 0.9rem;
+}
+
+.lang-switch .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.4rem 0.9rem;
+}
+
+.lang-switch .dropdown-item.active,
+.lang-switch .dropdown-item:active {
+    background: var(--navy);
+    color: #ffffff;
 }
 
 @media (max-width: 991.98px) {
     .lang-switch {
         margin-left: 0;
-        padding-left: 0.8rem;
-        border-left: none;
+    }
+
+    .lang-switch .dropdown-menu {
+        margin: 0 0 0.75rem 1.25rem;
     }
 }
 
