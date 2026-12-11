@@ -1367,6 +1367,52 @@ body.home-body {
     height: auto;
 }
 
+.home-appointments {
+    list-style: none;
+    padding: 0;
+    margin: 0.85rem 0 0;
+    font-size: 0.98rem;
+    line-height: 1.5;
+}
+
+.home-appointments li + li {
+    margin-top: 0.3rem;
+}
+
+.home-appointments strong {
+    font-weight: 600;
+}
+
+.home-appointments em {
+    color: var(--text-secondary);
+}
+
+.home-appointments a {
+    text-decoration: underline;
+    text-decoration-color: rgba(20, 69, 122, 0.3);
+    text-underline-offset: 2px;
+}
+
+.lang-switch {
+    display: flex;
+    margin-left: 1rem;
+    padding-left: 0.75rem;
+    border-left: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.lang-switch .nav-link {
+    margin-left: 0;
+    padding: 1rem 0.45rem !important;
+}
+
+@media (max-width: 991.98px) {
+    .lang-switch {
+        margin-left: 0;
+        padding-left: 0.8rem;
+        border-left: none;
+    }
+}
+
 
 .page-mast {
     margin-bottom: 2.25rem;
