@@ -1358,9 +1358,9 @@ body.home-body {
 }
 
 .home-intro-thesis {
-    margin: 0.85rem 0 0;
-    font-size: 1.2rem;
-    font-style: italic;
+    margin: 0.5rem 0 0;
+    font-size: 1.3rem;
+    color: var(--text-secondary);
 }
 
 .home-intro img {
@@ -1377,7 +1377,12 @@ body.home-body {
 }
 
 .home-appointments li + li {
-    margin-top: 0.3rem;
+    margin-top: 0.6rem;
+}
+
+.link-lang {
+    font-size: 0.85em;
+    color: var(--text-secondary);
 }
 
 .home-appointments strong {
